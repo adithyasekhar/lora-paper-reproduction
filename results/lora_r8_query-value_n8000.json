@@ -1,0 +1,43 @@
+{
+  "run": "lora_r8_query-value_n8000",
+  "model": "roberta-base",
+  "method": "lora",
+  "rank": 8,
+  "targets": "query,value",
+  "train_size": 8000,
+  "epochs": 2.0,
+  "steps": 500,
+  "lr": 0.0005,
+  "trainable_params": 887042,
+  "total_params": 125534212,
+  "lora_params": 294912,
+  "trainable_pct": 0.7066,
+  "val_acc_before": 0.4908256880733945,
+  "val_acc": 0.9174311926605505,
+  "best_val_acc": 0.9174311926605505,
+  "history": [
+    {
+      "step": 125,
+      "val_acc": 0.9071100917431193,
+      "elapsed_s": 471.7
+    },
+    {
+      "step": 250,
+      "val_acc": 0.9174311926605505,
+      "elapsed_s": 1746.8
+    },
+    {
+      "step": 375,
+      "val_acc": 0.9139908256880734,
+      "elapsed_s": 2131.6
+    },
+    {
+      "step": 500,
+      "val_acc": 0.9174311926605505,
+      "elapsed_s": 2465.3
+    }
+  ],
+  "train_time_s": 2465.3,
+  "s_per_step": 4.931,
+  "device": "cpu"
+}

@@ -1,0 +1,8 @@
+torch>=2.2
+transformers>=4.44
+peft>=0.12
+datasets>=2.20
+accelerate>=0.33
+matplotlib>=3.7
+# Vertex AI job launcher
+google-cloud-aiplatform>=1.60

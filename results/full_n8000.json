@@ -1,0 +1,43 @@
+{
+  "run": "full_n8000",
+  "model": "roberta-base",
+  "method": "full",
+  "rank": null,
+  "targets": null,
+  "train_size": 8000,
+  "epochs": 2.0,
+  "steps": 500,
+  "lr": 2e-05,
+  "trainable_params": 124647170,
+  "total_params": 124647170,
+  "lora_params": null,
+  "trainable_pct": 100.0,
+  "val_acc_before": 0.4908256880733945,
+  "val_acc": 0.9231651376146789,
+  "best_val_acc": 0.9231651376146789,
+  "history": [
+    {
+      "step": 125,
+      "val_acc": 0.911697247706422,
+      "elapsed_s": 383.7
+    },
+    {
+      "step": 250,
+      "val_acc": 0.9162844036697247,
+      "elapsed_s": 760.9
+    },
+    {
+      "step": 375,
+      "val_acc": 0.9162844036697247,
+      "elapsed_s": 1142.3
+    },
+    {
+      "step": 500,
+      "val_acc": 0.9231651376146789,
+      "elapsed_s": 1518.2
+    }
+  ],
+  "train_time_s": 1518.2,
+  "s_per_step": 3.036,
+  "device": "cpu"
+}
