@@ -2,7 +2,7 @@
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-2.x-EE4C2C?logo=pytorch&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Transformers%20%2B%20PEFT-FFD21E?logo=huggingface&logoColor=black)
-![Vertex AI](https://img.shields.io/badge/Google%20Cloud-Vertex%20AI-4285F4?logo=googlecloud&logoColor=white)
+![Vertex AI](https://img.shields.io/badge/Google%20Cloud-Vertex%20AI%20launcher-4285F4?logo=googlecloud&logoColor=white)
 ![Paper](https://img.shields.io/badge/paper-ICLR%202022-b31b1b)
 
 An independent reproduction of the central claim of
@@ -96,8 +96,9 @@ python cloud/vertex_job.py --project YOUR_PROJECT --bucket YOUR_BUCKET --method 
 python cloud/vertex_job.py --project YOUR_PROJECT --bucket YOUR_BUCKET --method full
 ```
 
-About $0.75/hour, and each full-data run takes under 30 minutes. New projects need a T4 GPU quota increase
-first.
+About $0.75/hour, and each full-data run takes under 30 minutes. **Status:** the launcher is included but has
+not been run yet. It needs a billing-enabled Google Cloud project and a T4 GPU quota increase, and every number
+in this README comes from the CPU runs above.
 
 ## Repository layout
 
